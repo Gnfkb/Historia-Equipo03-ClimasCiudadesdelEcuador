@@ -9,3 +9,5 @@
 **Historia en Tableau:** Ver Historia:
 
 (https://public.tableau.com/views/Historia_Equipo03_Climas/Historia1?:language=esES&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
+https://gnfkb.github.io/Historia-Equipo03-ClimasCiudadesdelEcuador/
